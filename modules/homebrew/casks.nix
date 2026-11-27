@@ -18,6 +18,7 @@
   "hazeover"
   "icon-composer"
   "kekaexternalhelper"
+  "krita"
   "neteasemusic"
   "notprotonnot/notproton/notproton"
   "obs"
