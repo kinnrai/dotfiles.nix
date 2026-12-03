@@ -38,6 +38,22 @@
         "type": "github"
       }
     },
+    "catppuccin-tridactyl": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1780750713,
+        "narHash": "sha256-YGleO6ZGUi8r6HhPbIjjr9hVh1M80qxqAdOcKU7yuvo=",
+        "owner": "devnullvoid",
+        "repo": "tridactyl",
+        "rev": "5066fe2b1cfe5abb7eb9fd3a58512a75a51221c9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "devnullvoid",
+        "repo": "tridactyl",
+        "type": "github"
+      }
+    },
     "crane": {
       "locked": {
         "lastModified": 1785541369,
@@ -309,6 +325,7 @@
     "root": {
       "inputs": {
         "_1password-shell-plugins": "_1password-shell-plugins",
+        "catppuccin-tridactyl": "catppuccin-tridactyl",
         "ghostty-cursor-shaders": "ghostty-cursor-shaders",
         "home-manager": "home-manager",
         "homebrew-cask": "homebrew-cask",

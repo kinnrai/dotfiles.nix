@@ -25,7 +25,7 @@
     ./toolchains.nix
     ./xdg.nix
     ./zellij
-    ./zen-browser.nix
+    ./zen-browser
     ./zoxide.nix
     ./zsh
   ];

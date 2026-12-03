@@ -41,6 +41,10 @@
       url = "github:sahaj-b/ghostty-cursor-shaders";
       flake = false;
     };
+    catppuccin-tridactyl = {
+      url = "github:devnullvoid/tridactyl";
+      flake = false;
+    };
     yazi-flavors = {
       url = "github:yazi-rs/flavors";
       flake = false;
