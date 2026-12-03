@@ -23,10 +23,9 @@ let
   ) themes;
 in
 {
-  programs.zen-browser.nativeMessagingHosts = [ pkgs.tridactyl-native ];
-
   xdg.configFile = themeFiles // {
-    "tridactyl/tridactylrc".text =
-      lib.concatMapStrings (name: "loadtheme ${name}\n") (builtins.attrNames themes);
+    "tridactyl/tridactylrc".text = lib.mkBefore (
+      lib.concatMapStringsSep "\n" (name: "loadtheme ${name}") (builtins.attrNames themes)
+    );
   };
 }
