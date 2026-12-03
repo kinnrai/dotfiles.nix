@@ -1,5 +1,27 @@
-{ ... }:
+{ config, lib, osConfig, pkgs, ... }:
 
+let
+  aerospace = lib.getExe config.programs.aerospace.package;
+  hs = lib.escapeShellArg "${osConfig.homebrew.prefix}/bin/hs";
+
+  centerFloatingWindow = pkgs.writeShellScript "center-floating-window" ''
+    set -eu
+
+    # Only the window detection callback supplies a window ID.
+    if [[ $# -gt 0 ]]; then
+      id=$1
+    else
+      read -r id layout < <(
+        ${aerospace} list-windows --focused \
+          --format '%{window-id} %{window-layout}'
+      )
+      [[ "$layout" == floating ]] || exit 0
+    fi
+
+    [[ "$id" =~ ^[0-9]+$ ]] || exit 1
+    exec ${hs} -c "windows.center($id)"
+  '';
+in
 {
   programs.aerospace = {
     enable = true;
@@ -119,6 +141,7 @@
           ];
           f = [
             "layout floating tiling"
+            "exec-and-forget ${centerFloatingWindow}"
             "mode main"
           ];
           backspace = [
@@ -146,6 +169,16 @@
       };
 
       on-window-detected = [
+        {
+          "if" = {
+            app-id = "com.mitchellh.ghostty";
+            window-title-regex-substring = "^TridactylEditor$";
+          };
+          run = [
+            "layout floating"
+            ''exec-and-forget ${centerFloatingWindow} "$AEROSPACE_WINDOW_ID"''
+          ];
+        }
         {
           "if".app-id = "com.parallels.desktop.console";
           run = "move-node-to-workspace 10";
