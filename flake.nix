@@ -37,6 +37,10 @@
       url = "github:NotProtonNot/homebrew-notproton";
       flake = false;
     };
+    hammerspoon-spoons = {
+      url = "github:Hammerspoon/Spoons";
+      flake = false;
+    };
     ghostty-cursor-shaders = {
       url = "github:sahaj-b/ghostty-cursor-shaders";
       flake = false;

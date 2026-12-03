@@ -13,6 +13,7 @@
     ./fzf
     ./ghostty.nix
     ./git.nix
+    ./hammerspoon
     ./lazygit.nix
     ./mise.nix
     ./neovim.nix
