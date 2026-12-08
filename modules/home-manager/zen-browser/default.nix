@@ -3,6 +3,7 @@
 {
   imports = [
     inputs.zen-browser.homeModules.beta
+    ./search.nix
     ./tridactyl
   ];
 
