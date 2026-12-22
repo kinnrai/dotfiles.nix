@@ -3,13 +3,9 @@
 {
   imports = [
     inputs.zen-browser.homeModules.beta
-    ./search.nix
+    ./search
     ./tridactyl
   ];
 
-  programs.zen-browser = {
-    enable = true;
-
-    darwin.packageMode = "signed";
-  };
+  programs.zen-browser.enable = true;
 }
