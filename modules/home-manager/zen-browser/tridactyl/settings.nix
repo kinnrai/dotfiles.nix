@@ -3,6 +3,7 @@
     set allowautofocus false
     set bmarkfoldersearch true
     set completions.Tab.statusstylepretty true
+    set findhighlighttimeout 3000
     set hinthideobscured true
     set markjumpnoisy false
     set modeindicatorshowkeys true
