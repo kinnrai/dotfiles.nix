@@ -6,7 +6,10 @@
     asciinema
     bruno
     bruno-cli
-    blender
+    # Re-enable once the pinned nixpkgs includes the Darwin fixes for Jolt and Blender.
+    # https://github.com/NixOS/nixpkgs/pull/605177
+    # https://github.com/NixOS/nixpkgs/pull/605195
+    # blender
     btop
     chafa
     chezmoi
