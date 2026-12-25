@@ -29,9 +29,7 @@
     httpie
     iina
     imhex
-    # Re-enable once nixpkgs ships CLion 2026.3.0.1 or later.
-    # https://github.com/NixOS/nixpkgs/issues/590447
-    # clion
+    clion
     goland
     intellij-idea
     pycharm
