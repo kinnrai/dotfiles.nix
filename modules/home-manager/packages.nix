@@ -31,11 +31,11 @@
     imhex
     # Re-enable once nixpkgs ships CLion 2026.3.0.1 or later.
     # https://github.com/NixOS/nixpkgs/issues/590447
-    # jetbrains.clion
-    jetbrains.goland
-    jetbrains.idea
-    jetbrains.pycharm
-    jetbrains.webstorm
+    # clion
+    goland
+    intellij-idea
+    pycharm
+    webstorm
     keka
     kubernetes-helm
     lazydocker
